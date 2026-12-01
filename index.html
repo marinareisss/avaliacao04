@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pizzaria MR — pizzas artesanais, ingredientes selecionados e sabor de verdade.">
+
+    <title>Pizzaria MR | Sabor que reúne</title>
+
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container nav-wrap">
+            <a class="brand" href="#inicio">
+                <span class="brand-mark">MR</span>
+                <span>
+                    PIZZARIA <b>MR</b>
+                    <small>FORNO • SABOR • TRADIÇÃO</small>
+                </span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+            >
+                <i></i>
+                <i></i>
+                <i></i>
+            </button>
+
+            <nav class="nav" aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Nossa história</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a class="nav-cta" href="#pedido">Faça seu pedido ↗</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção inicial -->
+        <section class="hero" id="inicio">
+            <div class="hero-bg"></div>
+
+            <div class="container hero-content">
+                <div class="eyebrow">
+                    <span></span>
+                    PIZZA ARTESANAL • FEITA COM PAIXÃO
+                </div>
+
+                <h1>
+                    Uma fatia de<br>
+                    <em>felicidade</em> em cada pedaço.
+                </h1>
+
+                <p>
+                    Massa preparada com carinho, ingredientes selecionados e
+                    aquele sabor que transforma qualquer encontro em um momento especial.
+                </p>
+
+                <div class="actions">
+                    <a class="btn" href="#cardapio">Conheça nosso cardápio ↗</a>
+                    <a class="plain-link" href="#sobre">A história da MR →</a>
+                </div>
+
+                <div class="hero-note">
+                    — MASSA ARTESANAL. INGREDIENTES DE VERDADE.
+                </div>
+            </div>
+
+            <div class="seal">
+                MR
+                <small>SAINDO<br>DO FORNO</small>
+            </div>
+        </section>
+
+        <!-- Nossa história -->
+        <section class="section about" id="sobre">
+            <div class="container about-grid">
+                <img
+                    class="about-img"
+                    src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=85"
+                    alt="Pizza artesanal preparada no forno"
+                >
+
+                <div>
+                    <div class="eyebrow dark">
+                        <span></span>
+                        O JEITO MR DE FAZER
+                    </div>
+
+                    <h2>
+                        O cuidado na massa.<br>
+                        <em>A paixão no sabor.</em>
+                    </h2>
+
+                    <p>
+                        Na Pizzaria MR, cada pizza é preparada para compartilhar
+                        bons momentos. Unimos receitas clássicas, ingredientes
+                        de qualidade e um toque especial em cada combinação.
+                    </p>
+
+                    <a class="under-link" href="#diferenciais">
+                        Descubra nossos diferenciais ↗
+                    </a>
+
+                    <div class="signature">
+                        <b>MR</b>
+                        <span>
+                            <strong>Pizzaria MR</strong>
+                            <small>Feita para reunir pessoas</small>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cardápio -->
+        <section class="section menu-section" id="cardapio">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">
+                            <span></span>
+                            ESCOLHAS QUE DÃO ÁGUA NA BOCA
+                        </div>
+
+                        <h2>Favoritas da <em>casa</em></h2>
+                    </div>
+
+                    <p>
+                        Clássicos irresistíveis e combinações<br>
+                        que conquistam no primeiro pedaço.
+                    </p>
+                </div>
+
+                <div class="cards">
+                    <article class="food-card">
+                        <div class="photo">
+                            <img
+                                src="imagem02/pizza01.jpg"
+                                alt="Pizza de calabresa"
+                            >
+                            <label>MAIS PEDIDA</label>
+                            <button class="add" type="button" data-name="MR Calabresa" aria-label="Adicionar MR Calabresa">+</button>
+                        </div>
+
+                        <div class="food-info">
+                            <div>
+                                <h3>MR Calabresa</h3>
+                                <p>Molho da casa, calabresa e cebola</p>
+                            </div>
+                            <strong>R$ 49,90</strong>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <div class="photo">
+                            <img
+                                src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85"
+                                alt="Pizza de quatro queijos"
+                            >
+                            <label>ESPECIAL</label>
+                            <button class="add" type="button" data-name="Quatro Queijos" aria-label="Adicionar Quatro Queijos">+</button>
+                        </div>
+
+                        <div class="food-info">
+                            <div>
+                                <h3>Quatro Queijos</h3>
+                                <p>Mussarela, provolone, parmesão e gorgonzola</p>
+                            </div>
+                            <strong>R$ 56,90</strong>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <div class="photo">
+                            <img
+                                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85"
+                                alt="Pizza marguerita"
+                            >
+                            <label>CLÁSSICA</label>
+                            <button class="add" type="button" data-name="Marguerita" aria-label="Adicionar Marguerita">+</button>
+                        </div>
+
+                        <div class="food-info">
+                            <div>
+                                <h3>Marguerita</h3>
+                                <p>Mussarela, tomate e manjericão fresco</p>
+                            </div>
+                            <strong>R$ 45,90</strong>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="menu-bottom">
+                    <span>Escolha sua favorita e compartilhe.</span>
+                    <a class="outline-btn" href="#pedido">Peça agora ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferenciais -->
+        <section class="section features" id="diferenciais">
+            <div class="container">
+                <div class="section-head feature-head">
+                    <div>
+                        <div class="eyebrow dark">
+                            <span></span>
+                            NOSSO COMPROMISSO
+                        </div>
+
+                        <h2>O sabor está nos <em>detalhes.</em></h2>
+                    </div>
+
+                    <p>
+                        Mais do que pizza: uma experiência<br>
+                        pensada para você.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+                    <article>
+                        <span>01</span>
+                        <h3>Massa artesanal</h3>
+                        <p>Preparada com cuidado para uma textura leve e sabor marcante.</p>
+                    </article>
+
+                    <article>
+                        <span>02</span>
+                        <h3>Ingredientes selecionados</h3>
+                        <p>Combinações equilibradas que valorizam cada receita.</p>
+                    </article>
+
+                    <article>
+                        <span>03</span>
+                        <h3>Feita na hora</h3>
+                        <p>Pizza preparada com atenção para chegar quentinha à sua mesa.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chamada para compartilhar -->
+        <section class="experience">
+            <div class="experience-bg"></div>
+
+            <div class="container experience-content">
+                <div class="eyebrow">
+                    <span></span>
+                    MOMENTO BOM TEM SABOR
+                </div>
+
+                <h2>
+                    Reúna quem você ama<br>
+                    em volta de uma <em>pizza.</em>
+                </h2>
+
+                <p>
+                    Uma noite especial, uma comemoração ou simplesmente vontade
+                    de comer bem. A MR combina com seus momentos.
+                </p>
+
+                <a class="btn light" href="#pedido">Quero pedir ↗</a>
+            </div>
+        </section>
+
+        <!-- Formulário de pedido -->
+        <section class="section order" id="pedido">
+            <div class="container order-grid">
+                <div>
+                    <div class="eyebrow dark">
+                        <span></span>
+                        SUA PIZZA ESTÁ A UM PASSO
+                    </div>
+
+                    <h2>
+                        Hoje combina<br>
+                        com <em>Pizzaria MR.</em>
+                    </h2>
+
+                    <p>
+                        Entre em contato para consultar sabores, tamanhos e
+                        disponibilidade. Faça seu pedido e aproveite.
+                    </p>
+
+                    <div class="contact">
+                        ☎
+                        <span>
+                            <small>PEDIDOS E INFORMAÇÕES</small>
+                            <strong>(61) 99999-0000</strong>
+                        </span>
+                    </div>
+                </div>
+
+                <form id="orderForm">
+                    <label for="customer">Seu nome</label>
+                    <input
+                        id="customer"
+                        name="customer"
+                        type="text"
+                        placeholder="Como podemos te chamar?"
+                        required
+                    >
+
+                    <label for="flavor">Sabor desejado</label>
+                    <select id="flavor" name="flavor" required>
+                        <option value="">Selecione uma pizza</option>
+                        <option>MR Calabresa</option>
+                        <option>Quatro Queijos</option>
+                        <option>Marguerita</option>
+                        <option>Outro sabor</option>
+                    </select>
+
+                    <div class="form-row">
+                        <div>
+                            <label for="size">Tamanho</label>
+                            <select id="size" name="size">
+                                <option>Grande</option>
+                                <option>Média</option>
+                                <option>Pequena</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="quantity">Quantidade</label>
+                            <select id="quantity" name="quantity">
+                                <option>1 pizza</option>
+                                <option>2 pizzas</option>
+                                <option>3 pizzas</option>
+                                <option>4 ou mais</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <label for="details">
+                        Observação <small>(opcional)</small>
+                    </label>
+
+                    <textarea
+                        id="details"
+                        name="details"
+                        rows="3"
+                        placeholder="Borda ou alguma observação..."
+                    ></textarea>
+
+                    <button class="btn submit" type="submit">
+                        Enviar pedido demonstrativo ↗
+                    </button>
+
+                    <small class="note">
+                        Projeto acadêmico: formulário demonstrativo, sem envio de dados.
+                    </small>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container foot-top">
+            <a class="brand" href="#inicio">
+                <span class="brand-mark">MR</span>
+                <span>
+                    PIZZARIA <b>MR</b>
+                    <small>FORNO • SABOR • TRADIÇÃO</small>
+                </span>
+            </a>
+
+            <p>Todo encontro merece uma boa pizza.</p>
+            <a href="#inicio">VOLTAR AO TOPO ↑</a>
+        </div>
+
+        <div class="container foot-bottom">
+            <span>© 2026 Pizzaria MR</span>
+            <span>Landing Page responsiva • Projeto acadêmico</span>
+            <span>Instagram ↗</span>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
